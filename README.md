@@ -8,3 +8,12 @@ Masalah yang sering muncul saat menggunakan banyak AP secara terpisah antara lai
 Teknologi CAPsMAN (Controlled Access Point System Manager) yang dikembangkan oleh MikroTik memungkinkan manajemen terpusat terhadap banyak Access Point sekaligus. Ditambah dengan fitur Seamless Roaming, pengguna dapat berpindah dari satu AP ke AP lain tanpa putus koneksi, seolah-olah terhubung ke satu jaringan Wi-Fi yang sama. Proyek ini bertujuan untuk merancang dan mengimplementasikan jaringan Wi-Fi terpusat tersebut agar layanan internet menjadi stabil, efisien, dan nyaman digunakan di area yang luas.
 
 ![TOPOLOGI JARINGAN](Capturemin.PNG)
+
+
+Perangkat yang digunakan:
+-Router(2) = 1,gateway aktif HSRP 2,gateway siaga HSRP(cadangan)
+-Switch-Core(2) = 1,utama 2,cadangan
+-Switch-Akses(4) = 1,Zona A(Gudang Utama) 2,Zona B(Administrasi) 3,Zona C(Sortir Paket) 4,Zona D(Keamanan)
+-Server = Server Database & Aplikasi Ekspedisi
+
+
