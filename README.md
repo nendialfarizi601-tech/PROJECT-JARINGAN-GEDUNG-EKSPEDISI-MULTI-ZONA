@@ -79,6 +79,27 @@ Hasil Yang Diharapkan:
 
 - Sesudah diputus: EIGRP menghapus jalur yang gagal dan memasang jalur
 
+
+Daftar Pustaka
+ 
+Arief, S. (2019). Jaringan Komputer: Konsep dan Implementasi. Bandung: Pustaka Setia.
+ 
+Cisco Systems. (2021). Cisco IOS IP Routing: EIGRP Configuration Guide. Diakses dari https://www.cisco.com
+ 
+Cisco Systems. (2021). Configuring EtherChannel. Diakses dari https://www.cisco.com
+ 
+Cisco Systems. (2021). Hot Standby Router Protocol (HSRP) — Failover Configuration Guide. Diakses dari https://www.cisco.com
+ 
+Direktorat Pembinaan SMK. (2020). Modul Pembelajaran Jaringan Komputer Berbasis Cisco. Jakarta: Kementerian Pendidikan dan Kebudayaan.
+ 
+Hendrawan, D. (2018). Teknologi VLAN dan Penerapannya pada Jaringan Lokal. Jurnal Teknologi Informasi, 12(2), 45–52.
+ 
+Ibrahim, M. (2020). Perancangan dan Konfigurasi Jaringan Komputer. Yogyakarta: Andi Offset.
+ 
+Nasution, H. (2019). Analisis Perbandingan Protokol Perutean EIGRP dan Mekanisme Failover HSRP. Jurnal Ilmiah Teknik Elektro Komputer dan Informatika, 5(3), 211–218.
+ 
+Widodo, P. (2018). Manajemen Jaringan Komputer. Jakarta: Erlangga.
+
  
 
 
