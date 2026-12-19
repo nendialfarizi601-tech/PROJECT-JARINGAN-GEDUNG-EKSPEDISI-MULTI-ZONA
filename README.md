@@ -98,7 +98,10 @@ Ibrahim, M. (2020). Perancangan dan Konfigurasi Jaringan Komputer. Yogyakarta: A
  
 Nasution, H. (2019). Analisis Perbandingan Protokol Perutean EIGRP dan Mekanisme Failover HSRP. Jurnal Ilmiah Teknik Elektro Komputer dan Informatika, 5(3), 211–218.
  
-Widodo, P. (2018). Manajemen Jaringan Komputer. Jakarta: Erlangga.
+Widodo, P. (2018). Manajemen Jaringan Komputer.
+ Jakarta: Erlangga.
+
+Sutanto, B. (2020). Konfigurasi Jaringan Cisco untuk SMK. Surakarta: CV Jaringan Teknik.
 
  
 
