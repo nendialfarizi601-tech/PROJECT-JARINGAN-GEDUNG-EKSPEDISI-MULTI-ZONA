@@ -50,9 +50,7 @@ Hasil Yang Diharapkan:
 
 - Saat R1 dihidupkan kembali → R1 kembali menjadi Active karena prioritasnya lebih tinggi dan preemption aktif
 
-
 -Pengujian EtherChannel
-
 Tujuan: Memastikan jika satu kabel terputus, lalu lintas tetap berjalan melalui jalur lain dalam kelompok EtherChannel.
 
 Langkah:
