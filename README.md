@@ -11,6 +11,7 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 
 
 Perangkat yang digunakan:
+
 -Router(2) = 1,gateway aktif HSRP 2,gateway siaga HSRP(cadangan)
 -Switch-Core(2) = 1,utama 2,cadangan
 -Switch-Akses(4) = 1,Zona A(Gudang Utama) 2,Zona B(Administrasi) 3,Zona C(Sortir Paket) 4,Zona D(Keamanan)
@@ -24,11 +25,13 @@ Teknologi yang Digunakan
 -Etherchannel
 -HSRP & Mekanisme Failover
 
-Cara Pengujian
+Cara Pengujian:
+
 -pengujian HSRP-Mekanisme Failover Gateway
 Tujuan: Memverifikasi bahwa jika router utama (R1) mati, terjadi failover otomatis di mana R2 mengambil alih peran gateway tanpa mengubah pengaturan IP pada perangkat pengguna.
 
 Langkah:
+
 1. Cek status HSRP di R1 dan R2 dengan perintah:  show standby brief . Catat router mana yang berstatus Active dan Standby
 
 2. Dari PC di zona B, jalankan perintah ping berkelanjutan:  ping -t 8.8.8.8 
@@ -40,6 +43,7 @@ Langkah:
 5. Nyalakan kembali R1 dan amati perubahannya
 
 Hasil Yang Diharapkan:
+
 - Saat R1 aktif → R1 = Active, R2 = Standby
 
 - Saat R1 dimatikan → R2 berubah menjadi Active dalam waktu kurang dari 10 detik, ping dari PC tetap berjalan tanpa perlu mengubah alamat gateway  Ini adalah mekanisme failover yang berfungsi
@@ -48,9 +52,11 @@ Hasil Yang Diharapkan:
 
 
 -Pengujian EtherChannel
+
 Tujuan: Memastikan jika satu kabel terputus, lalu lintas tetap berjalan melalui jalur lain dalam kelompok EtherChannel.
 
 Langkah:
+
 1. Dari PC di zona A, lakukan ping terus-menerus ke PC di zona B:  ping -t 192.168.20.10 
 
 2. Di SW-Core1, matikan salah satu port yang tergabung dalam Port-Channel 1
@@ -58,6 +64,7 @@ Langkah:
 3. Amati hasil ping
 
 Hasil yang Diharapkan: 
+
 - Ping hanya berhenti sesaat (1–2 detik), kemudian berjalan normal kembali
 
 - Perintah  show etherchannel summary  menunjukkan salah satu port dalam status  down  tetapi Port-Channel tetap dalam status  P (bundel berfungsi) 
