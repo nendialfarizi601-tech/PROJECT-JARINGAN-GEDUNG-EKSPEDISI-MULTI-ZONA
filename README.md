@@ -18,7 +18,8 @@ Perangkat yang digunakan:
 -Server = Server Database & Aplikasi Ekspedisi
 -PC (4) = Bekerja Di Setiap Zona
 
-Teknologi yang Digunakan
+Teknologi yang Digunakan:
+
 -Cisco
 -Vlan
 -Eigrp
@@ -50,7 +51,7 @@ Hasil Yang Diharapkan:
 
 - Saat R1 dihidupkan kembali → R1 kembali menjadi Active karena prioritasnya lebih tinggi dan preemption aktif
 
--Pengujian EtherChannel
+- Pengujian EtherChannel
 Tujuan: Memastikan jika satu kabel terputus, lalu lintas tetap berjalan melalui jalur lain dalam kelompok EtherChannel.
 
 Langkah:
@@ -71,6 +72,7 @@ Pengujian EIGRP-Jalur Alternatif Antar-Zona
 Tujuan: Memastikan EIGRP dapat menemukan dan beralih ke jalur alternatif secara otomatis ketika jalur utama terputus.
 
 Langkah:
+
 1. Catat tabel perutean pada R1 dengan perintah:  show ip route 
 
 2. Matikan antarmuka utama yang menghubungkan R1 ke switch inti
