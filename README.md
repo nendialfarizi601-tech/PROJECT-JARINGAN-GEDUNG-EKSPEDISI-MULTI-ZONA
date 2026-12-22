@@ -7,7 +7,6 @@ Apabila jaringan hanya menggunakan satu jalur tanpa sistem cadangan, maka ketika
  
 Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat mengambil alih secara otomatis ketika router utama mengalami gangguan. Mekanisme ini disebut failover. Dengan adanya EIGRP, EtherChannel, dan HSRP, diharapkan jaringan pada Gedung Ekspedisi Multi-Zona menjadi lebih handal, efisien, dan tetap terhubung secara berkelanjutan.
 
-
 ⌨️ [TOPOLOGI JARINGAN](Capturemin.PNG)
 
 
