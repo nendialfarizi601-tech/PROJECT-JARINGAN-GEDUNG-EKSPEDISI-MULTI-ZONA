@@ -13,13 +13,9 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 📂 Perangkat yang digunakan:
 
 - Router(1) = 1,gateway aktif HSRP 
-
 - Switch-Core(1) = 1,utama/inti
-
 - Switch-Akses(2) = 1,Zona A(Gudang Utama) 2,Zona B(Administrasi)
-
 - Server = Server Database & Aplikasi Ekspedisi
-
 - PC (4) = Bekerja Di Setiap Zona
 
 🛠️ Teknologi yang Digunakan:
