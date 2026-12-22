@@ -21,9 +21,13 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 🛠️ Teknologi yang Digunakan:
 
 -Cisco
+
 -Vlan
+
 -Eigrp
+
 -Etherchannel
+
 -HSRP & Mekanisme Failover
 
 Cara Pengujian:
