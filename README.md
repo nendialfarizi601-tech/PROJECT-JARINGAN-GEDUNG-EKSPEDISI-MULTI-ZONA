@@ -12,10 +12,15 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 
 📂 Perangkat yang digunakan:
 
-- Router(1) = 1,gateway aktif HSRP 
+- Router(1) = 1,gateway aktif HSRP
+ 
 - Switch-Core(1) = 1,utama/inti
-- Switch-Akses(2) = 1,Zona A(Gudang Utama) 2,Zona B(Administrasi)
+
+- Switch-Akses(2) = 1,Zona A(Gudang Utama) 2,Zona
+ B(Administrasi)
+
 - Server = Server Database & Aplikasi Ekspedisi
+
 - PC (4) = Bekerja Di Setiap Zona
 
 🛠️ Teknologi yang Digunakan:
@@ -32,7 +37,7 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 
 Cara Pengujian:
 
-- pengujian HSRP-Mekanisme Failover Gateway
+-pengujian HSRP-Mekanisme Failover Gateway
 Tujuan: Memverifikasi bahwa jika router utama (R1) mati, terjadi failover otomatis di mana R2 mengambil alih peran gateway tanpa mengubah pengaturan IP pada perangkat pengguna.
 
 Langkah:
