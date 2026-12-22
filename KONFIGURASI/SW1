@@ -26,6 +26,5 @@ interface Fa0/2
  switchport mode access
  switchport access vlan 10
  no shutdown
-
 exit
-write memory
+
