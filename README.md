@@ -1,16 +1,16 @@
 # PROJECT JARINGAN GEDUNG EKSPEDISI MULTI-ZONA
-Mengimplementasikan EIGRP, EtherChannel, dan HSRP untuk Failover otomatis
+📁 Mengimplementasikan EIGRP, EtherChannel, dan HSRP untuk Failover otomatis
 
-Gedung ekspedisi multi-zona membutuhkan jaringan komputer yang stabil untuk mendukung kegiatan di setiap area, seperti lobi, ruang kerja, gudang, dan pelayanan. Semakin banyak perangkat yang terhubung, maka dibutuhkan sistem jaringan yang mampu menjaga koneksi tetap berjalan meskipun terjadi gangguan pada salah satu perangkat atau jalur.
+🧠 Gedung ekspedisi multi-zona membutuhkan jaringan komputer yang stabil untuk mendukung kegiatan di setiap area, seperti lobi, ruang kerja, gudang, dan pelayanan. Semakin banyak perangkat yang terhubung, maka dibutuhkan sistem jaringan yang mampu menjaga koneksi tetap berjalan meskipun terjadi gangguan pada salah satu perangkat atau jalur.
  
 Apabila jaringan hanya menggunakan satu jalur tanpa sistem cadangan, maka ketika terjadi gangguan pada router atau link, seluruh aktivitas jaringan dapat terhenti. Oleh karena itu, dibutuhkan EIGRP sebagai routing protocol yang mampu memilih jalur alternatif dengan cepat. Selain itu, EtherChannel diterapkan untuk menggabungkan beberapa link sehingga bandwidth menjadi lebih besar dan koneksi menjadi lebih stabil.
  
 Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat mengambil alih secara otomatis ketika router utama mengalami gangguan. Mekanisme ini disebut failover. Dengan adanya EIGRP, EtherChannel, dan HSRP, diharapkan jaringan pada Gedung Ekspedisi Multi-Zona menjadi lebih handal, efisien, dan tetap terhubung secara berkelanjutan.
 
-[TOPOLOGI JARINGAN](Capturemin.PNG)
+⌨️ [TOPOLOGI JARINGAN](Capturemin.PNG)
 
 
-Perangkat yang digunakan:
+📂 Perangkat yang digunakan:
 
 -Router(2) = 1,gateway aktif HSRP 2,gateway siaga HSRP(cadangan)
 -Switch-Core(2) = 1,utama 2,cadangan
@@ -18,7 +18,7 @@ Perangkat yang digunakan:
 -Server = Server Database & Aplikasi Ekspedisi
 -PC (4) = Bekerja Di Setiap Zona
 
-Teknologi yang Digunakan:
+🛠️ Teknologi yang Digunakan:
 
 -Cisco
 -Vlan
@@ -87,7 +87,7 @@ Hasil Yang Diharapkan:
 - Sesudah diputus: EIGRP menghapus jalur yang gagal dan memasang jalur
 
 
-Daftar Pustaka
+📕 Daftar Pustaka
  
 Arief, S. (2019). Jaringan Komputer: Konsep dan Implementasi. Bandung: Pustaka Setia.
  
