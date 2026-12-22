@@ -12,10 +12,14 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 
 📂 Perangkat yang digunakan:
 
--Router(2) = 1,gateway aktif HSRP 2,gateway siaga HSRP(cadangan)
+-Router(1) = 1,gateway aktif HSRP 2,gateway siaga HSRP(cadangan)
+
 -Switch-Core(1) = 1,utama 2,cadangan
+
 -Switch-Akses(2) = 1,Zona A(Gudang Utama) 2,Zona B(Administrasi) 3,Zona C(Sortir Paket) 4,Zona D(Keamanan)
+
 -Server = Server Database & Aplikasi Ekspedisi
+
 -PC (4) = Bekerja Di Setiap Zona
 
 🛠️ Teknologi yang Digunakan:
