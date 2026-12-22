@@ -34,4 +34,3 @@ ip dhcp pool ZONA-B
  dns-server 8.8.8.8
 
 exit
-write memory
