@@ -1,5 +1,5 @@
 # PROJECT JARINGAN GEDUNG EKSPEDISI MULTI-ZONA
-📁 Mengimplementasikan EIGRP, EtherChannel, dan HSRP untuk Failover otomatis
+📁 Implementasi EIGRP, EtherChannel, dan HSRP untuk Failover otomatis
 
 🧠 Gedung ekspedisi multi-zona membutuhkan jaringan komputer yang stabil untuk mendukung kegiatan di setiap area, seperti lobi, ruang kerja, gudang, dan pelayanan. Semakin banyak perangkat yang terhubung, maka dibutuhkan sistem jaringan yang mampu menjaga koneksi tetap berjalan meskipun terjadi gangguan pada salah satu perangkat atau jalur.
  
