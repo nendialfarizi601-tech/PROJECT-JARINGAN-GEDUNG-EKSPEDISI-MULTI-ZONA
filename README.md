@@ -9,6 +9,7 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 
 ⌨️ [TOPOLOGI JARINGAN](Capturemin.PNG)
 
+
 📂 Perangkat yang digunakan:
 
 -Router(2) = 1,gateway aktif HSRP 2,gateway siaga HSRP(cadangan)
