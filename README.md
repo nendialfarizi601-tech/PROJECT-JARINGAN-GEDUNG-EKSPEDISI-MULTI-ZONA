@@ -13,8 +13,8 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 📂 Perangkat yang digunakan:
 
 -Router(2) = 1,gateway aktif HSRP 2,gateway siaga HSRP(cadangan)
--Switch-Core(2) = 1,utama 2,cadangan
--Switch-Akses(4) = 1,Zona A(Gudang Utama) 2,Zona B(Administrasi) 3,Zona C(Sortir Paket) 4,Zona D(Keamanan)
+-Switch-Core(1) = 1,utama 2,cadangan
+-Switch-Akses(2) = 1,Zona A(Gudang Utama) 2,Zona B(Administrasi) 3,Zona C(Sortir Paket) 4,Zona D(Keamanan)
 -Server = Server Database & Aplikasi Ekspedisi
 -PC (4) = Bekerja Di Setiap Zona
 
@@ -85,15 +85,6 @@ Hasil Yang Diharapkan:
 - Sebelum diputus: jalur langsung tercantum dalam tabel rute dengan metrik tertentu
 
 - Sesudah diputus: EIGRP menghapus jalur yang gagal dan memasang jalur
-
-No	Nama Perangkat	Jumlah	Fungsi
-1	Router	1	Gateway utama
-2	SW-Core	1	Switch pusat/inti
-3	SW-A	1	Switch akses — Zona A
-4	SW-B	1	Switch akses — Zona B
-5	Server	1	Server database & data
-6	PC 1–4	4	Komputer kerja pengguna
-
 
 
 📕 Daftar Pustaka
