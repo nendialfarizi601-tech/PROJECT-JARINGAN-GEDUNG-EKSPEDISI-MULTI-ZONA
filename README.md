@@ -37,7 +37,7 @@ Untuk menjaga ketersediaan gateway, diterapkan HSRP agar router cadangan dapat m
 
 Cara Pengujian:
 
--pengujian HSRP-Mekanisme Failover Gateway
+pengujian HSRP-Mekanisme Failover Gateway
 Tujuan: Memverifikasi bahwa jika router utama (R1) mati, terjadi failover otomatis di mana R2 mengambil alih peran gateway tanpa mengubah pengaturan IP pada perangkat pengguna.
 
 Langkah:
